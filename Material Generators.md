@@ -19,6 +19,16 @@ Both `cost` and `production` are a `MaterialCollection`: simply a map of materia
 
 Currently there is no need to register the individual type of material separately. Anything that is referenced by a generator type will exist in game. This does mean that you have to be careful to spell everything correctly as you can accidentally create a new type of material. 
 
+Use the command below to get a block item that places a generator of a certain type to test it out. Since the data is stored as nbt, these can also be added to loot tables.
+
+```
+/give @p basedefense:looted_generator{type:"basedefense:metal",tier:0}
+```
+
 ## Config
 
-The global rate at which materials are generated is defined by the `materialGenerationTickInterval` config entry in `basedefense-synced.json5`. Each generator a team owns will add its `production` to their storage once per interval. It's measured in ticks (twentieths of a second).
+- `basedefense-synced.json5`
+
+The global rate at which materials are generated is defined by the `materialGenerationTickInterval` field. Each generator a team owns will add its `production` to their storage once per interval. It's measured in ticks (twentieths of a second).
+
+Which type of generator should be used when a Terrain Generator spawns depends on the biome. The `terrainGeneratorTypes` field is a map of biome resource locations to generator type resource locations. The first time you open a world, the generated config file will contain all the registered biomes (including modded ones), set to `basedefense:empty`.
