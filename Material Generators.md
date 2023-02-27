@@ -27,8 +27,10 @@ Use the command below to get a block item that places a generator of a certain t
 
 ## Config
 
-- `basedefense-synced.json5`
+Edit the `world/serverconfig/basedefense-synced.json5` file. 
 
-The global rate at which materials are generated is defined by the `materialGenerationTickInterval` field. Each generator a team owns will add its `production` to their storage once per interval. It's measured in ticks (twentieths of a second).
+The global rate at which materials are generated is defined by the `materialGenerationTickInterval` field. Each generator a team owns will add its `production` to their storage once per interval. It's measured in ticks (twentieths of a second).  
 
-Which type of generator should be used when a Terrain Generator spawns depends on the biome. The `terrainGeneratorTypes` field is a map of biome resource locations to generator type resource locations. The first time you open a world, the generated config file will contain all the registered biomes (including modded ones), set to `basedefense:empty`.
+Which type of generator should be used when a Terrain Generator spawns depends on the biome. The `terrainGeneratorTypes` field is a map of biome resource locations to generator type resource locations. The first time you open a world, the generated config file will contain all the registered biomes (including modded ones), set to `basedefense:empty`.  
+
+The icon to use for rendering each material type in guis is set by `materialTextures`. It's a map of material resource locations to 16x16 texture locations. Ex. `"basedefense:silver": "minecraft:textures/item/iron_ingot.png",`.  

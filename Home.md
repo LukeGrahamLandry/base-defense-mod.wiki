@@ -12,6 +12,9 @@ Materials can be spent in a few ways.
     - to unlock crafting recipes
 - [The shop](Material-Shop)
     - to buy items
+    - to buy ammo for turrets
+- [Turrets](Turrets)
+    - to defend your base
 
 You must also keep your base block safe. [Monsters will attack every night](Base-Attacks). WIP.
 
