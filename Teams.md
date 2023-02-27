@@ -1,3 +1,10 @@
-Players can work together by forming a team. All materials and production of materials are shared and accessible by all team members. 
+Players can work together by forming a team. All materials and production of materials are shared and accessible by all team members.  
 
-Currently there is no user interface for team management. Each player is automatically put on a new team with just themselves. However, since all data is stored by team rather than by player, it will be easy to implement this later and could even be done as an integration with an existing mod such as FTB Teams. 
+There will probably be a gui for this eventually.  
+
+- The owner of a team can use `/baseteam invite <name>` to invite another player to join their team.  
+- You can accept an invite with `/baseteam accept_invite <name>` (where `<name>` is the player that owns the team).  
+- The owner can kick someone off the team with `/baseteam kick <name>`.
+- You can leave your team with `/baseteam leave`.
+
+Everyone starts out as the owner of a team of only themselves. The last member of a team cannot leave but they can accept invites to join a different team. The mod relies on everyone being on a team at all times even if they're just alone. When the last member of a team joins a different one, the team's materials are transferred to the new one. However, ownership of generators and turrets are not yet transferred.  
