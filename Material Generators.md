@@ -14,6 +14,11 @@ Object Structure:
     - `cost`: how many materials must be spent to upgrade to this level.
     - `production`: how many materials are generated at this level.
     - `minBaseLevel`: determines when a team unlocks the ability to upgrade to this tier. Optional, defaults to 0. 
+- `capture`: configure requirements to claim the generator. Optional, defaults to just right click it.
+    - `waves`: a list of resource locations of [Attack Waves](Base-Attacks). Required. An empty list will allow instance capture by right clicking. 
+    - `radiusBlocks`: a team member must stay within x blocks of the generator during the capturing process. Optional, defaults to infinity. 
+    - `durationTicks`: how long until the capture times out. Optional, defaults to infinity. 
+    - `failOnTimeout`: what happens when the capture times out. If `true`, the capture will fail. If `false`, the capture will succeed. Optional, defaults to `false`. 
 
 Both `cost` and `production` are a `MaterialCollection`: simply a map of material type resource locations to integers representing an amount.
 
@@ -24,6 +29,8 @@ Use the command below to get a block item that places a generator of a certain t
 ```
 /give @p basedefense:looted_generator{type:"basedefense:metal",tier:0}
 ```
+
+The `capture` field give you a way to make claiming terrain generators more challenging. When its configured for a type, right clicking the generator will start an attack instead of directly claiming the generator. Very similar to the nightly base attacks. If the team successfully defends the generator from the monsters, they capture it. 
 
 ## Config
 
