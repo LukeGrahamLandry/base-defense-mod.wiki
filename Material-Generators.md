@@ -15,7 +15,7 @@ Object Structure:
     - `production`: how many materials are generated at this level.
     - `minBaseLevel`: determines when a team unlocks the ability to upgrade to this tier. Optional, defaults to 0. 
 - `capture`: configure requirements to claim the generator. Optional, defaults to just right click it.
-    - `waves`: a list of resource locations of [Attack Waves](Base-Attacks). Required. An empty list will allow instance capture by right clicking. 
+    - `waves`: a list of resource locations of [Attack Waves](Base-Attacks). Required. An empty list will allow instant capture by right clicking. 
     - `radiusBlocks`: a team member must stay within x blocks of the generator during the capturing process. Optional, defaults to infinity. 
     - `durationTicks`: how long until the capture times out. Optional, defaults to infinity. 
     - `failOnTimeout`: what happens when the capture times out. If `true`, the capture will fail. If `false`, the capture will succeed. Optional, defaults to `false`. 
